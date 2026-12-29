@@ -1,0 +1,9 @@
+Hello GitHub!
+
+My name is Ajay Kumar.
+I am a CSE AIML student.
+I am learning programming.
+This GitHub project.
+
+My Goal:
+Become an App Developer.
